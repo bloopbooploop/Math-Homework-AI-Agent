@@ -32,7 +32,11 @@ In the terminal,
 In the terminal, type:<br>
     ``` uv run main.py ```
 
-The image below shows the sample result of this project. <br>
+The image below shows the sample result of this project. 
+
 ![If you can't see the image, you can open the .png file in my project directory](sample_result.png)
 
 
+
+This project is inspired by Tech with Tim on Youtube:<br>
+3 Python AI Projects for Beginners - Full Tutorial: https://youtu.be/XZdY15sHUa8?si=ki3hSHJE2s6qmibg (08:52)
